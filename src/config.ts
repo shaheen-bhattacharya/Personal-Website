@@ -13,91 +13,68 @@ export const siteConfig = {
   skills: ["Python", "Java", "C/C++", "SQL", "HTML/CSS/JS", "PyTorch", "TensorFlow", "Git", "REST APIs", "Office 365", "Google Suite"],
   projects: [
     {
+      name: "Ember",
+      description:
+        "Built a dynamically typed programming language in C++17 featuring a lexer, single-pass Pratt-parser compiler, stack-based bytecode virtual machine, compiler design, effecient I/O, profiling, and precise mark-sweep garbage collection. Benchmarked the VM at approximately 200M bytecode dispatches/second, achieving up to 2.3× faster execution than CPython on compute-heavy workloads. Designed the runtime around performance-critical execution paths, memory management, and low-level execution primitives as a foundation for future baseline and optimizing JIT compilation.",
+      link: "https://github.com/shaheen-bhattacharya/Ember",
+      skills: ["Gemini API", "Automation", "AI/ML Development", "Gmail API"],
+    },
+    {
       name: "Focus Tracker",
       description:
-        "Developed a Chrome extension with Flask API backend using Claude API classify websites as distracting in real time. Trained custom model on web-scraped datasets achieving 85% accuracy; integrated HTTP GET/POST request handling.",
+        "Built a productivity-focused browser extension using React, Node.js, and NoSQL to block 1000+ distracting websites while synchronizing user preferences across devices. Developed scalable Express.js REST APIs and containerized backend microservices with Docker, enabling real-time usage analytics and cross-device synchronization",
       link: "https://github.com/shaheen-bhattacharya/FocusExtention",
       skills: ["Full Stack Development", "FlaskAPI", "React", "UI/UX", "Python"],
     },
-    {
-      name: "BotaniScan",
-      description:
-        "This is an app which allows you to track the health conditions of your plants and see whether or not they are infected. The AI model trained here is close to 97% accuracy and it can correctly identify your plants in most cases.",
-      link: "https://github.com/shaheen-bhattacharya/BotaniScan",
-      skills: ["Model Training", "Data Analysis", "Fine Tuning", "HTML/CSS/JS"],
-    },
-    {
-      name: "Summailize",
-      description:
-        "Summailize is a smart email assistant that automatically fetches unread Gmail messages, summarizes them using Google Gemini AI, categorizes them into types (like Job Opportunity, Event, Promotion, etc.), applies labels inside Gmail, and shows you desktop notifications. Built for users who find it inconvenient to navigate through thousands of unread emails.",
-      link: "https://github.com/shaheen-bhattacharya/Summailize",
-      skills: ["REST API", "Automation", "AI/ML Development", "Gmail API"],
-    },
+    
   ],
   experience: [
-    {
-      company: "University of Maryland",
-      title: "Undergraduate AI/ML Researcher",
-      dateRange: "Sep. 2025 - Present",
-      bullets: [
-        "Conducting research on Vision Transformers for tracking Mesoscale Convective Systems (MCS) using 1TB+ data",
-        "Researching UNet architechture as well as XGBoost for time series analysis",
-        "Testing segmentation algorithms on datasets to validate accuracy",
-      ],
-    },
-    {
-      company: "Northrop Grumman Innovation Lab",
-      title: "Software Engineering Researcher",
-      dateRange: "Sep. 2025 - Present",
-      bullets: [
-        "Developing AR simulation software modeling data flow across components using Python and computer vision",
-        "Integrated Python FaceMesh for double blink camera detection for autonomous actions",
-        "Presented software to team members during meetings",
-      ],
-    },
-    {
-      company: "Narb",
-      title: "Software Engineering Intern",
-      dateRange: "Jul 2025 - Present",
-      bullets: [
-        "Working on nHabit mobile app, integrating Geimini API for location accuracy",
-        "Architecting the app using TypeScript for consistency in the codebase",
-        "Testing narb's custom LLM with custom prompts and determining fallacies in the model",
-      ],
-    },
-    {
-      company: "NuCulture",
-      title: "Software Engineering Intern",
-      dateRange: "Jun 2025 - May 2025",
-      bullets: [
-        "Built ai_video_editor, a full-stack AI application leveraging Meta SlowFast for video frame sequencing and OpenAI Whisper for speech-to-text transcription for automated edit generation",
-        "Trained a custom AI inference model on 500GB of media to identify optimal cut points in video.",
-      ],
-    },
-    {
-      company: "MRP Solutions",
-      title: "QA Engineering Intern",
-      dateRange: "Aug 2024 - April 2025",
-      bullets: [
-        "Created a library for FTIR scanner to analyze contamination in plastic caps and liners",
-        "Developed ~15 programs to automatically measure precisely and accurately the dimensions of plastic caps",
+  {
+    company: "WhatNot",
+    title: "Software Engineering Intern",
+    dateRange: "May 2026 - Aug 2026",
+    bullets: [
+      "Shipped 25+ production pull requests using Git, developing Python, C++, and Django backend services for video frame analysis, integrating Stripe chargeback data with Gemini API for automated video analysis.",
+      "Designed high-throughput Dagster pipelines with Kafka event streaming and Redis/Memcached caching, processing 500+ hours of livestream and transaction data using AWS and PostgreSQL, with WebSockets supporting 500K+ concurrent users and Kubernetes orchestration.",
+      "Built high-performance C++ microservices communicating through gRPC, enabling low-latency user-to-seller messaging and real-time livestream transactions.",
+      "Developed real-time fraud detection infrastructure using parallel agents and behavioral risk models, leveraging A/B testing to reduce fraudulent livestream viewer impressions from 13% to 9.72%."
+    ],
+  },
+  {
+    company: "Children's National Hospital",
+    title: "Machine Learning Engineering Intern",
+    dateRange: "Feb 2026 - May 2026",
+    bullets: [
+      "Built native Android/iOS interfaces using Kotlin and ExecuTorch for GPU-accelerated PyTorch video inference, leveraging Meta SlowFast and YOLOv10 to reduce manual video analysis time from 6 minutes to 45 seconds.",
+      "Developed Python and asynchronous Node.js microservices for real-time video analytics, processing 200+ videos using MySQL and Azure while optimizing GPU/TPU inference pipelines.",
+      "Containerized GPU-enabled services with Docker and automated validation using Pytest, improving deployment reliability and debugging across Linux environments."
+    ],
+  },
+  {
+    company: "Northrop Grumman",
+    title: "Software Engineering Intern",
+    dateRange: "Sep 2025 - Dec 2025",
+    bullets: [
+      "Developed multithreaded C++ modules for prototype augmented-reality glasses, processing 5,000+ sensor measurements per second for real-time object detection.",
+      "Built and unit tested distributed backend services using Java, Spring Boot, and Hibernate, supporting 8 parallel predictive simulation workloads across different file systems.",
+      "Improved Git-based continuous integration reliability using GitHub Actions, resolving 4 flaky tests through targeted refactoring and improving automated build and deployment stability on embedded systems."
       ],
     },
   ],
   education: [
     {
       school: "University of Maryland",
-      degree: "Bachelor of Science in Computer Science",
-      dateRange: "Expected 2027",
+      degree: "B.S. Computer Science & Mathematics",
+      dateRange: "2028",
       achievements: [
         "Presidential Scholarship",
         "Computer Science Courses: Object-Oriented Programming I&II (Java), Intro to Computer Systems (C), Discrete Structures",
-        "Mathematics Courses: Advanced Calculus II, Applied Probability and Statistics, Calculus I–III",
+        "Mathematics Courses: Advanced Calculus II, Applied Probability and Statistics, Calculus I–III"
       ],
     },
     {
       school: "Princeton University",
-      degree: "Mathematics Dual Enrollment",
+      degree: "Mathematics",
       dateRange: "2024 - 2025",
       achievements: [
         "Relevant Coursework: Real Analysis, Linear Algebra (Honors)",
