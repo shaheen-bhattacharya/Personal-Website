@@ -17,7 +17,7 @@ export const siteConfig = {
       description:
         "Built a dynamically typed programming language in C++17 featuring a lexer, single-pass Pratt-parser compiler, stack-based bytecode virtual machine, compiler design, effecient I/O, profiling, and precise mark-sweep garbage collection. Benchmarked the VM at approximately 200M bytecode dispatches/second, achieving up to 2.3× faster execution than CPython on compute-heavy workloads. Designed the runtime around performance-critical execution paths, memory management, and low-level execution primitives as a foundation for future baseline and optimizing JIT compilation.",
       link: "https://github.com/shaheen-bhattacharya/Ember",
-      skills: ["Gemini API", "Automation", "AI/ML Development", "Gmail API"],
+      skills: ["C++17", "Virtual Machine", "Compiler Design", "Memory Management"],
     },
     {
       name: "Focus Tracker",
